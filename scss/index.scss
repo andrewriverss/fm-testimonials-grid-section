@@ -1,0 +1,146 @@
+@use 'variables';
+@use 'base';
+
+/* =========================================
+    GLOBAL STYLES
+   ========================================= */
+body {
+    background-color: var(--grey-100);
+    color: var(--blue);
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4.625rem 2.25rem;
+}
+
+/* =========================================
+    BLOCK: TESTIMONIALS
+   ========================================= */
+.testimonials {
+    width: min(100%, 69.6875rem);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        'one'
+        'two'
+        'three'
+        'four'
+        'five';
+    gap: 2.125rem;
+
+    @media (min-width: 768px) {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            'one one two five'
+            'three four four five';
+        gap: 1.375rem 2rem;
+    }
+}
+
+/* =========================================
+    BLOCK: CARD
+   ========================================= */
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    padding: 1.875rem 2rem 1.875rem 1.875rem;
+    border-radius: 8px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+
+    @media (min-width: 768px) {
+        padding: 2rem;
+    }
+
+    &--purple {
+        background-color: var(--purple-500);
+        color: var(--white);
+        background-image: url(/images/bg-pattern-quotation.svg);
+        background-repeat: no-repeat;
+        background-position: top 0 right 14%;
+        background-size: 106px;
+
+        @media (min-width: 768px) {
+            grid-area: one;
+        }
+    }
+
+    &--grey {
+        background-color: var(--grey-500);
+        color: var(--white);
+
+        @media (min-width: 768px) {
+            grid-area: two;
+        }
+    }
+
+    &--white {
+        background-color: var(--white);
+    }
+
+    &--dark {
+        background-color: var(--blue);
+        color: var(--white);
+
+        @media (min-width: 768px) {
+            grid-area: four;
+        }
+    }
+
+    &--jeanette {
+        @media (min-width: 768px) {
+            grid-area: three;
+        }
+    }
+
+    &--kira {
+        @media (min-width: 768px) {
+            grid-area: five;
+        }
+    }
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 0.875rem;
+    }
+
+    &__image {
+        width: 2rem;
+        border-radius: 50%;
+        border: 2px solid var(--purple-300);
+    }
+
+    &__name {
+        font-size: 0.8125rem;
+        font-weight: 500;
+        line-height: 1.5;
+    }
+
+    &__status {
+        font-size: 0.6875rem;
+        opacity: 0.8;
+    }
+
+    &__body {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    &__lead {
+        font-size: 1.25rem;
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: 0.001rem;
+    }
+
+    &__quote {
+        line-height: 1.38;
+        opacity: 0.8;
+    }
+}
