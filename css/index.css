@@ -166,7 +166,7 @@ body {
 .card--purple {
   background-color: var(--purple-500);
   color: var(--white);
-  background-image: url(/images/bg-pattern-quotation.svg);
+  background-image: url("../images/bg-pattern-quotation.svg");
   background-repeat: no-repeat;
   background-position: top 0 right 14%;
   background-size: 106px;
