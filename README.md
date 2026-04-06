@@ -25,7 +25,7 @@ This is a solution to the [Testimonials grid section challenge on Frontend Mento
 ### Links
 
 - Solution URL: [here](https://www.frontendmentor.io/solutions/testimonials-grid-section-w-bem-scss-grid-VVV4R-lZp3)
-- Live Site URL: [here](https://andrewriverss.github.io/fm-testimonials-grid-section/)
+- Live Site URL: [here](https://andres-rios-dev.github.io/fm-testimonials-grid-section/)
 
 ## My process
 
@@ -76,5 +76,4 @@ I will continue to explore how to make responsive designs using CSS Grid.
 
 ## Author
 
-- Website - [Andres Rios](https://andrewriverss.github.io/portfolio/)
-- Frontend Mentor - [@andrewriverss](https://www.frontendmentor.io/profile/andrewriverss)
+- Frontend Mentor - [@andres-rios-dev](https://www.frontendmentor.io/profile/andres-rios-dev)
